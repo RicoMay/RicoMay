@@ -1,41 +1,64 @@
-# Hi there, I'm May! 👋
+
+<div align="center">
+
+# Hi, I'm May! 👋
 
 ### Aspiring Software Engineer | AI & Computer Vision Enthusiast
 
-🎓 **Education**
-Yatanarpon Cyber City Technology University
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/YOLO-8A2BE2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+</p>
 
-💼 **Current Position**
-Internship Student – ALPRS Department
+</div>
 
-🚦 **Current Project**
-Traffic Red Light Violation Detection System
+---
 
-### 💻 Technical Skills
+## 👩‍💻 About Me
 
-- **Programming:** Python
-- **AI / Machine Learning:** YOLO, PyTorch
-- **Computer Vision:** OpenCV
-- **GUI Development:** PyQt6
-- **Tools:** Git, GitHub, Kaggle, Google Colab
+- 🎓 Yatanarpon Cyber City Technology University
+- 💼 Internship Student – ALPRS Department
+- 🚦 Working on Traffic Red Light Violation Detection System
+- 🤖 Interested in AI & Computer Vision
+- 🌱 Always learning new technologies
 
-### 🚀 Currently Learning
+---
+
+## 🛠️ Tech Stack
+
+| Category | Technologies |
+|---|---|
+| Programming | Python |
+| AI / ML | YOLO, PyTorch |
+| Computer Vision | OpenCV |
+| GUI Development | PyQt6 |
+| Tools | Git, GitHub, Kaggle, Google Colab |
+
+---
+
+## 🚀 Featured Project
+
+### 🚦 Traffic Red Light Violation Detection System
+
+An AI-based traffic monitoring system designed to detect red-light violations using YOLO object detection and computer vision techniques.
+
+**Technologies:** Python · YOLO · OpenCV · PyTorch · PyQt6
+
+---
+
+## 🌱 Currently Learning
 
 - Artificial Intelligence
 - Machine Learning
 - Computer Vision
-- Software Development
-
-### 📌 Featured Project
-
-**Traffic Red Light Violation Detection System**
-
-An AI-based system designed to detect red-light violations using YOLO object detection and computer vision techniques.
-
-### 🎯 My Goal
-
-To become a skilled Software Engineer and continuously improve my programming and problem-solving skills.
+- Software Engineering
 
 ---
 
-⭐ Thanks for visiting my profile!
+<div align="center">
+
+### Thanks for visiting my profile! ⭐
+
+</div>

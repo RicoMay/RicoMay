@@ -51,7 +51,7 @@
 ## 🚀 Featured Project
 
 ### 🚦 Traffic Red Light Violation Detection System
-
+https://github.com/RicoMay/Traffic-Red-Light-Violation-Detection-System
 An AI-based traffic monitoring system designed to detect red-light violations using YOLO object detection and computer vision techniques.
 
 **Technologies:** Python · YOLO · OpenCV · PyTorch · PyQt6

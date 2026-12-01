@@ -7,11 +7,10 @@
 <h1 align="center">
   <b>Hi, I'm May! 👋</b>
 </h1>
-
-### Aspiring Software Engineer | AI & Computer Vision Enthusiast
-
 <p align="center">
-  Aspiring Software Engineer | AI & Computer Vision Enthusiast
+  ### Aspiring Software Engineer | AI & Computer Vision Enthusiast
+</p>
+<p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/YOLO-8A2BE2?style=for-the-badge" />
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />

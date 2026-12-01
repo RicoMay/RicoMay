@@ -1,20 +1,27 @@
 
-
 <div align="center">
   <img src="banner.png" width="100%" alt="May Me Me Zaw" />
-  <h1>
-    <b>Hi, I'm May! 👋</b>
-  </h1>
-  <h2>
-     Aspiring Software Engineer | AI & Computer Vision Enthusiast
-  </h2>
+
+  <br/>
+
+  <p>
+    <strong>
+      <span style="font-size: 32px;">Hi, I'm May! 👋</span>
+    </strong>
+  </p>
+
+  <p>
+    <strong>
+      Aspiring Software Engineer | AI & Computer Vision Enthusiast
+    </strong>
+  </p>
+
   <p>
     <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
     <img src="https://img.shields.io/badge/YOLO-8A2BE2?style=for-the-badge" />
     <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
     <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
   </p>
-
 </div>
 
 ---

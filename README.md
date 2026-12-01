@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi there, I'm May! 👋
 
-<!--
-**RicoMay/RicoMay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Engineer | AI & Computer Vision Enthusiast
 
-Here are some ideas to get you started:
+🎓 **Education**
+Yatanarpon Cyber City Technology University
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💼 **Current Position**
+Internship Student – ALPRS Department
+
+🚦 **Current Project**
+Traffic Red Light Violation Detection System
+
+### 💻 Technical Skills
+
+- **Programming:** Python
+- **AI / Machine Learning:** YOLO, PyTorch
+- **Computer Vision:** OpenCV
+- **GUI Development:** PyQt6
+- **Tools:** Git, GitHub, Kaggle, Google Colab
+
+### 🚀 Currently Learning
+
+- Artificial Intelligence
+- Machine Learning
+- Computer Vision
+- Software Development
+
+### 📌 Featured Project
+
+**Traffic Red Light Violation Detection System**
+
+An AI-based system designed to detect red-light violations using YOLO object detection and computer vision techniques.
+
+### 🎯 My Goal
+
+To become a skilled Software Engineer and continuously improve my programming and problem-solving skills.
+
+---
+
+⭐ Thanks for visiting my profile!

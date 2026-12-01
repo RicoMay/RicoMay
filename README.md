@@ -7,9 +7,9 @@
 <h1 align="center">
   <b>Hi, I'm May! 👋</b>
 </h1>
-<p align="center">
-  ### Aspiring Software Engineer | AI & Computer Vision Enthusiast
-</p>
+<h2 align="center">
+   Aspiring Software Engineer | AI & Computer Vision Enthusiast
+</h2>
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/YOLO-8A2BE2?style=for-the-badge" />

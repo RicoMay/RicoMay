@@ -3,8 +3,10 @@
 <div align="center">
   <img src="banner.png" width="100%" alt="May Me Me Zaw" />
 </div>
-<div align="center">
-# Hi, I'm May! 👋
+
+<h1 align="center">
+  <b>Hi, I'm May! 👋</b>
+</h1>
 
 ### Aspiring Software Engineer | AI & Computer Vision Enthusiast
 
